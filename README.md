@@ -191,6 +191,7 @@ Over the years, I have been collecting a list of my go-to resources for cartogra
 ## Tutorials / Guides / Forums
 
 - [Intro to the Geo Command Line](https://developmentseed.org/blog/2015/08/28/geo-command-line-introduction/): A blog post by yours truly to introduce GIS/mapping people to the wonderful world of the command line.
+- [Animate a flight route from London to Rome](https://animationmap.com/guides/animate-travel-route): A short exercise in matching a moving symbol to a route, with an editable project and three timed steps.
 - [Making web maps with JavaScript](https://github.com/mjfoster83/web-map-workshop "LeafletJS Tutorial"): A series of web mapping tutorials by Mike Foster.
 - [Series of web, web development, web mapping, etc tutorials from DUSPviz](http://duspviz.mit.edu/tutorials/)
 - [Aligned Left](http://alignedleft.com/tutorials/d3): Scott Murray's great D3 tutorials
